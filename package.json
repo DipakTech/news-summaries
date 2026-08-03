@@ -1,0 +1,15 @@
+{
+  "name": "haatma-daily",
+  "version": "1.0.0",
+  "description": "Generate clean daily HTML news pages from haatma.com business category using Playwright browser agent",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/run.js",
+    "start:all": "node scripts/run-all.js",
+    "scrape": "node scripts/scrape.js",
+    "generate": "node scripts/generate.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}
